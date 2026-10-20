@@ -1789,6 +1789,36 @@ html.light .moon-icon { display: none; }
   border-color: var(--accent-emerald);
 }
 
+.pub-btn {
+  background: rgba(1, 117, 194, 0.08);
+  border-color: rgba(1, 117, 194, 0.3);
+}
+
+.pub-btn:hover {
+  background: rgba(1, 117, 194, 0.18);
+  border-color: #0175C2;
+  box-shadow: 0 4px 15px rgba(1, 117, 194, 0.25);
+}
+
+.pub-btn .store-icon {
+  color: #38BDF8;
+}
+
+.github-btn {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
+.github-btn:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.4);
+  box-shadow: 0 4px 15px rgba(255, 255, 255, 0.15);
+}
+
+.github-btn .store-icon {
+  color: var(--text-main);
+}
+
 .store-badge-btn:hover .external-icon {
   transform: translate(2px, -2px);
   color: var(--flutter-cyan);

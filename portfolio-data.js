@@ -11,7 +11,7 @@ const PORTFOLIO_DATA = {
   personal: {
     name: 'MD Farzid Ahmed',
     role: 'Flutter Developer | Software Engineer | Mobile App Developer',
-    location: 'Mohakhali, Dhaka, Bangladesh',
+    location: 'Rajbari, Bangladesh',
     phone: '+880 1751757891',
     whatsapp: 'https://wa.me/8801751757891',
     whatsappNumber: '+880 1751757891',
@@ -25,6 +25,38 @@ const PORTFOLIO_DATA = {
 
   // ---------------- Projects List ---------------- //
   projects: [
+    {
+      id: 'file-pick-animation',
+      title: 'file_pick_animation',
+      category: 'Published Flutter Package on pub.dev',
+      metric: '160 Pub Points • 6 Platforms',
+      metricIcon: 'fa-box-open',
+      status: 'Published on pub.dev',
+      icon: 'fa-basketball',
+      bannerGradient: 'linear-gradient(135deg, #0284C7 0%, #0369A1 50%, #0F172A 100%)',
+      description: 'An open-source basketball shoot-and-drop file upload animation package for 6 platforms, scoring 160 pub points with drag trajectory, Bezier curves, and net physics.',
+      bullets: [
+        'Published an open-source basketball shoot-and-drop file upload animation package for <strong>6 platforms</strong>, scoring <strong>160 pub points</strong>.',
+        'Built <strong>drag-to-aim trajectory, Bezier-curve flight, net physics</strong>, and a progress card with customizable theme, file types, and callbacks.'
+      ],
+      tags: ['Flutter Package', 'Dart', '160 Pub Points', 'Open Source', 'Bezier Flight Physics', 'pub.dev'],
+      links: [
+        {
+          type: 'pub',
+          label: 'pub.dev Package',
+          subtext: 'View on',
+          icon: 'fa-solid fa-box-open',
+          url: 'https://pub.dev/packages/file_pick_animation'
+        },
+        {
+          type: 'github',
+          label: 'GitHub Repo',
+          subtext: 'View on',
+          icon: 'fa-brands fa-github',
+          url: 'https://github.com/farzidahmed/file_pick_animations'
+        }
+      ]
+    },
     {
       id: 'legacy-keeper',
       title: 'Legacy Keeper',
@@ -82,7 +114,7 @@ const PORTFOLIO_DATA = {
           label: 'Google Play Store',
           subtext: 'Get it on',
           icon: 'fa-brands fa-google-play',
-          url: 'https://play.google.com/store/apps/details?id=com.mydirectbazzarecommerce.app&pcampaignid=web_share'
+          url: 'https://play.google.com/store/apps/details?id=com.mydirectbazzarecommerce'
         }
       ]
     },
@@ -181,7 +213,7 @@ const PORTFOLIO_DATA = {
     {
       category: 'Languages & Framework',
       icon: 'fa-code',
-      items: ['Flutter', 'Dart']
+      items: ['Flutter', 'Dart', 'OOP Concepts']
     },
     {
       category: 'State Management',
@@ -191,7 +223,7 @@ const PORTFOLIO_DATA = {
     {
       category: 'Architecture',
       icon: 'fa-sitemap',
-      items: ['MVVM', 'Repository Pattern', 'Clean Architecture']
+      items: ['MVVM', 'Bloc Pattern Architecture', 'Feature-first Pattern']
     },
     {
       category: 'Backend & APIs',
@@ -199,14 +231,14 @@ const PORTFOLIO_DATA = {
       items: ['REST API', 'WebSockets', 'Socket.IO', 'Firebase (Auth, Firestore, FCM)']
     },
     {
-      category: 'Storage & Caching',
+      category: 'Storage',
       icon: 'fa-database',
-      items: ['SQLite', 'Hive', 'SharedPreferences']
+      items: ['SQLite', 'SharedPreferences']
     },
     {
-      category: 'Integrations & Payments',
+      category: 'Integrations',
       icon: 'fa-plug-circle-bolt',
-      items: ['Google Maps API', 'Stripe Gateway', 'RevenueCat', 'Third-Party APIs']
+      items: ['Google Maps', 'Stripe', 'RevenueCat', 'Third-Party APIs']
     },
     {
       category: 'Testing & Tooling',
@@ -214,9 +246,14 @@ const PORTFOLIO_DATA = {
       items: ['Unit Testing', 'Widget Testing', 'Git & GitHub', 'CI/CD (Fastlane)']
     },
     {
-      category: 'Deployment & Distribution',
+      category: 'Deployment',
       icon: 'fa-cloud-arrow-up',
-      items: ['App Store Publishing', 'Play Store Publishing', 'Push Notifications', 'Cross-Platform Development']
+      items: ['App Store & Play Store Publishing', 'Push Notifications', 'Cross-Platform Development']
+    },
+    {
+      category: 'Figma & UI/UX',
+      icon: 'fa-brands fa-figma',
+      items: ['UI/UX Implementation', 'Design-to-Code']
     }
   ],
 

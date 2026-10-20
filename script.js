@@ -24,9 +24,10 @@ function initTypewriter() {
 
   const roles = [
     'Flutter & Dart Development',
+    'Open-Source Packages (pub.dev)',
     'Cross-Platform iOS & Android Apps',
     'Provider & Riverpod State Management',
-    'MVVM & Clean Architecture',
+    'MVVM & Bloc Pattern Architecture',
     'Real-time Chat & Live Location Tracking',
     'Google Play & Apple App Store Publishing',
     'REST APIs & Firebase Integration'
@@ -212,10 +213,22 @@ function initProjects() {
     if (proj.links && proj.links.length > 0) {
       linksHtml = proj.links.map(link => {
         const fullClass = link.isFullWidth ? 'full-width-btn' : '';
-        const btnTypeClass = link.type === 'apple' ? 'apple-btn' : 'google-btn';
+        let btnTypeClass = 'google-btn';
+        if (link.type === 'apple') btnTypeClass = 'apple-btn';
+        else if (link.type === 'pub') btnTypeClass = 'pub-btn';
+        else if (link.type === 'github') btnTypeClass = 'github-btn';
+
+        let iconClass = link.icon;
+        if (!iconClass) {
+          if (link.type === 'apple') iconClass = 'fa-brands fa-apple';
+          else if (link.type === 'pub') iconClass = 'fa-solid fa-box-open';
+          else if (link.type === 'github') iconClass = 'fa-brands fa-github';
+          else iconClass = 'fa-brands fa-google-play';
+        }
+
         return `
           <a href="${link.url}" target="_blank" rel="noopener noreferrer" class="store-badge-btn ${btnTypeClass} ${fullClass}">
-            <i class="${link.icon || (link.type === 'apple' ? 'fa-brands fa-apple' : 'fa-brands fa-google-play')} store-icon"></i>
+            <i class="${iconClass} store-icon"></i>
             <div class="store-btn-text">
               <small>${link.subtext || 'Get it on'}</small>
               <strong>${link.label}</strong>
