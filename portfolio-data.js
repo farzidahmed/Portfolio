@@ -19,7 +19,7 @@ const PORTFOLIO_DATA = {
     github: 'https://github.com/farzidahmed',
     linkedin: 'https://linkedin.com/in/farzid-ahmed',
     experienceYears: '2+',
-    publishedAppsCount: '5+',
+    publishedAppsCount: '6+',
     projectsDeliveredCount: '10+'
   },
 
@@ -80,6 +80,34 @@ const PORTFOLIO_DATA = {
           subtext: 'Get it on',
           icon: 'fa-brands fa-google-play',
           url: 'https://play.google.com/store/apps/details?id=com.legacykeeper.legacykeeper',
+          isFullWidth: true
+        }
+      ]
+    },
+    {
+      id: 'cruzehub',
+      title: 'CruzeHub',
+      category: 'Automotive & Motorcycle Social Network',
+      metric: 'Interactive Routes • Meets',
+      metricIcon: 'fa-map-location-dot',
+      status: 'Live on App Store',
+      icon: 'fa-car-side',
+      bannerGradient: 'linear-gradient(135deg, #BE123C 0%, #E11D48 50%, #0F172A 100%)',
+      description: 'All-in-one iOS platform for car and motorcycle enthusiasts to discover events, connect with clubs, share vehicle builds in a Digital Garage, and explore interactive meets and cruise routes.',
+      bullets: [
+        'Architected an all-in-one iOS community app using <strong>Flutter & Dart</strong>, structured with <strong>RxDart, Provider, and GetIt</strong> (dependency injection) with <strong>flutter_screenutil</strong> responsive layout.',
+        'Engineered interactive map features via <strong>Google Maps SDK</strong> with custom vehicle markers, cruise route polylines, and live geolocation to discover car meets and drives.',
+        'Built <strong>Digital Garage</strong> build showcases, club creation & membership management, real-time club chat, and 1-on-1 direct messaging using <strong>WebSockets & Pusher Channels</strong>.',
+        'Implemented a social feed (likes, comments, bookmarks), <strong>Sign in with Apple</strong>, 1-tap <strong>native iOS calendar sync</strong> for meet RSVPs, and <strong>Dio</strong> networking with centralized interceptors.'
+      ],
+      tags: ['Flutter', 'Dart', 'iOS App', 'RxDart & Provider', 'GetIt DI', 'Google Maps SDK', 'WebSockets / Pusher', 'Dio', 'Sign in with Apple', 'iOS Calendar Sync', 'App Store'],
+      links: [
+        {
+          type: 'apple',
+          label: 'Apple App Store',
+          subtext: 'Download on',
+          icon: 'fa-brands fa-apple',
+          url: 'https://apps.apple.com/us/app/cruzehub/id6785221894',
           isFullWidth: true
         }
       ]
@@ -218,27 +246,27 @@ const PORTFOLIO_DATA = {
     {
       category: 'State Management',
       icon: 'fa-cubes',
-      items: ['Provider', 'Riverpod']
+      items: ['Provider', 'Riverpod', 'RxDart', 'GetIt']
     },
     {
       category: 'Architecture',
       icon: 'fa-sitemap',
-      items: ['MVVM', 'Bloc Pattern Architecture', 'Feature-first Pattern']
+      items: ['MVVM', 'Bloc Pattern Architecture', 'Feature-first Pattern', 'Dependency Injection']
     },
     {
       category: 'Backend & APIs',
       icon: 'fa-network-wired',
-      items: ['REST API', 'WebSockets', 'Socket.IO', 'Firebase (Auth, Firestore, FCM)']
+      items: ['REST API', 'Dio (Interceptors)', 'WebSockets', 'Pusher Channels', 'Socket.IO', 'Firebase (Auth, FCM)']
     },
     {
       category: 'Storage',
       icon: 'fa-database',
-      items: ['SQLite', 'SharedPreferences']
+      items: ['SQLite', 'SharedPreferences', 'Offline Caching']
     },
     {
       category: 'Integrations',
       icon: 'fa-plug-circle-bolt',
-      items: ['Google Maps', 'Stripe', 'RevenueCat', 'Third-Party APIs']
+      items: ['Google Maps SDK', 'Sign in with Apple', 'Native Calendar Sync', 'Stripe', 'RevenueCat', 'Third-Party APIs']
     },
     {
       category: 'Testing & Tooling',
@@ -253,7 +281,7 @@ const PORTFOLIO_DATA = {
     {
       category: 'Figma & UI/UX',
       icon: 'fa-brands fa-figma',
-      items: ['UI/UX Implementation', 'Design-to-Code']
+      items: ['UI/UX Implementation', 'Design-to-Code', 'ScreenUtil Responsive UI', 'Lottie & Shimmer Loaders']
     }
   ],
 
