@@ -142,7 +142,7 @@ const PORTFOLIO_DATA = {
           label: 'Google Play Store',
           subtext: 'Get it on',
           icon: 'fa-brands fa-google-play',
-          url: 'https://play.google.com/store/apps/details?id=com.mydirectbazzarecommerce'
+          url: 'https://play.google.com/store/apps/details?id=com.mydirectbazzarecommerce.app&pcampaignid=web_share'
         }
       ]
     },
